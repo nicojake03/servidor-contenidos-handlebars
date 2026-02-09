@@ -1,0 +1,18 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial;
+}
+h1 {
+    color: royalblue;
+}
+
+.priority-high {
+    color: red;
+    font-weight: bold;
+}
+.priority-medium {
+    color: orange;
+}
+.priority-low {
+    color: blue;
+}
